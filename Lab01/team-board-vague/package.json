@@ -1,0 +1,14 @@
+{
+  "name": "team-task-board",
+  "version": "1.0.0",
+  "description": "A small shared task board for teams",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
